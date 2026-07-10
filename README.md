@@ -119,6 +119,7 @@ npm run lint      # run ESLint
    (build `npm run build`, output `dist`).
 3. Deploy. `vercel.json` already provides the SPA routing fallback so dynamic
    routes work on direct access / refresh.
+4. deployed : https://podcastwave.vercel.app/
 
 ## 🔌 API
 
