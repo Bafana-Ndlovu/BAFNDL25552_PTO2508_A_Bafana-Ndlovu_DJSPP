@@ -1,0 +1,27 @@
+.paginationWrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 1rem 0;
+}
+.pageButton {
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  background-color: var(--tag-bg);
+  color: var(--text);
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.pageButton:hover {
+  background-color: var(--border);
+}
+.active {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+}
+.active:hover {
+  background-color: var(--accent);
+}

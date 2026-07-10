@@ -1,0 +1,65 @@
+/**
+ * Global styles and theme tokens.
+ *
+ * Colours are exposed as CSS custom properties so the whole UI can switch
+ * between light and dark mode by toggling the `data-theme` attribute on
+ * <html> (handled by ThemeContext). Every component references these tokens
+ * instead of hard-coded colours, so theming stays consistent app-wide.
+ */
+
+:root,
+:root[data-theme="light"] {
+  --bg: #f9f9f9;
+  --surface: #ffffff;
+  --surface-2: #f9fafb;
+  --text: #1a1a1a;
+  --grey-text: #555;
+  --text-subtle: #777;
+  --border: #e5e7eb;
+  --tag-bg: #eeeeee;
+  --accent: #7c3aed;
+  --accent-contrast: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.1);
+  --shadow-strong: rgba(0, 0, 0, 0.15);
+}
+
+:root[data-theme="dark"] {
+  --bg: #121212;
+  --surface: #1e1e1e;
+  --surface-2: #262626;
+  --text: #f5f5f5;
+  --grey-text: #b5b5b5;
+  --text-subtle: #9a9a9a;
+  --border: #333333;
+  --tag-bg: #333333;
+  --accent: #a78bfa;
+  --accent-contrast: #1a1a1a;
+  --shadow: rgba(0, 0, 0, 0.5);
+  --shadow-strong: rgba(0, 0, 0, 0.6);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/**
+ * Smooth colour transitions when switching light/dark theme, applied to the
+ * properties that actually change between themes. Kept short so it doesn't
+ * make interactive hovers feel sluggish.
+ */
+*,
+*::before,
+*::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+  /* Leave room for the fixed global audio player at the bottom. */
+  padding-bottom: 92px;
+}

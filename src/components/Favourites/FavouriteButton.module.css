@@ -1,0 +1,24 @@
+.fav {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.fav:hover {
+  transform: scale(1.12);
+  background: var(--surface-2);
+}
+
+.active {
+  border-color: var(--accent);
+}
